@@ -1,0 +1,79 @@
+print("Welcome! Let's create your very own dream car.")
+
+answer1 = input("What model car would you like? SUV, Compact SUV, Pickup Truck,or Sedan:\n")
+if answer1 == "SUV":
+    print(f"You have chosen a {answer1}.")
+elif answer1 == "Compact SUV": 
+    print(f"You have chosen a {answer1}.")
+elif answer1 == "Pickup Truck":
+    print(f"You have chosen a {answer1}.")
+elif answer1 == "Sedan":
+    print(f"You have chosen a {answer1}.")
+    answer2 = input("Would you like it to be a 4 door or 2 door sedan?\n")
+    if answer2 == "4 door":
+        print(f"You have chosen a {answer2} {answer1}.")
+    else:
+        print(f"You have chosen a {answer2} {answer1}.")
+
+answer3 = input("\nWhat color would you like the exterior to be? Black, White, Grey, or custom:\n")
+if answer3 == "Black":
+    print(f"You have chosen a {answer3} {answer1}.")
+elif answer3 == "White":
+    print(f"You have chosen a {answer3} {answer1}.")
+elif answer3 == "Grey":
+    print(f"You have chosen a {answer3} {answer1}.")
+elif answer3 == "custom":
+    print(f"You have chosen a {answer3} color {answer1}.")
+    answer4 = input("Would you like your custom color to be full body or just an accent color?\n")
+    answer5 = input("What custom color would you like?\n")
+    if answer4 == "full body":
+        print(f"You have chosen a {answer5}, {answer3} {answer1}.")
+    elif answer4 == "accent":
+        print(f"You have chosen a {answer1} with {answer5} accents.")
+
+answer6 = input("\nWhat fabric would you like the interior to be? Cloth or Leather:\n")
+if answer6 == "Cloth":
+    print(f"You have chosen a {answer3} {answer1} with {answer6} interior.")
+elif answer6 == "Leather":
+    print(f"You have chosen a {answer3} {answer1} with {answer6} interior.")
+
+answer7 = input("\nWhat color would you like the interior to be? Black, White, Grey, or Tan:\n")
+if answer7 == "Black":
+    print(f"You have chosen a {answer3} {answer1} with {answer7}, {answer6} interior.")
+elif answer7 == "White":
+    print(f"You have chosen a {answer3} {answer1} with {answer7}, {answer6} interior.")
+elif answer7 == "Grey":
+    print(f"You have chosen a {answer3} {answer1} with {answer7}, {answer6} interior.")
+elif answer7 == "Tan":
+    print(f"You have chosen a {answer3} {answer1} with {answer7}, {answer6} interior.")
+
+answer8 = input("\nWould you like to add ambient lighting? Yes or No:\n")
+if answer8 == "Yes":
+    answer9 = input("What color would you like?\n")
+    answer10 = input("Would like ceiling stars as well? Yes or No:\n")
+    if answer10 == "Yes":
+        print(f"You have chosen a {answer3} {answer1} with {answer7}, {answer6} interior and {answer9} ambient lighting and ceiling stars.")
+    if answer9 == "No":
+        print(f"You have chosen a {answer3} {answer1} with {answer7}, {answer6} interior and {answer9} ambient lighting.")
+elif answer8 == "No":
+    print(f"You have a {answer3} {answer1} with {answer7}, {answer6} interior with no ambient lighting.") 
+
+answer11 = input("\nWhat would you like to name you dream car?\n")
+
+print()
+print()
+print("Here is you dream car build!")
+print(f'The "{answer11}"')
+print(f"Model:{answer1}")
+if answer1 == "Sedan":
+    print(f"Type: {answer2}")
+print(f"Exterior color: {answer3}")
+if answer3 == "custom":
+    print(f"Custom style: {answer4}")
+    print(f"Custom color: {answer5}")
+print(f"Interior fabric: {answer6}")
+print(f"Interior color: {answer7}")
+print(f"Ambient lighting: {answer8}")
+if answer8 == "Yes":
+    print(f"Lighting color: {answer9}")
+    print(f"Ceiling stars: {answer10}")
